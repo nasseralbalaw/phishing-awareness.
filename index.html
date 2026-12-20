@@ -352,6 +352,44 @@ footer b{color:var(--g6)}
 .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:14px;font-weight:700;font-size:14px;z-index:99;opacity:0;transition:all .3s;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+
+/* story */
+.lab.wide{grid-column:1/-1;background:linear-gradient(135deg,#fff 55%,#FBF3E3)}
+.lab .new{position:absolute;left:66px;top:22px;font-size:11.5px;font-weight:800;color:#fff;background:var(--brick);padding:2px 9px;border-radius:99px}
+.char{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 16px;margin-bottom:14px}
+.char .av{width:58px;height:58px;margin:0;font-size:24px;font-family:'Reem Kufi';background:linear-gradient(135deg,var(--gold2),var(--gold));flex:none}
+.char b{color:var(--g8);font-size:17px;display:block}
+.char span{color:var(--muted);font-size:14px;line-height:1.6;display:block}
+.daybar{display:flex;align-items:center;gap:0;margin:4px 4px 12px;direction:rtl}
+.daybar i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--mint2);border:2px solid var(--mint2);transition:all .3s}
+.daybar s{flex:1;height:3px;background:var(--mint2)}
+.daybar i.ok{background:var(--ok);border-color:var(--ok)}
+.daybar i.mid{background:var(--gold);border-color:var(--gold)}
+.daybar i.bad{background:var(--bad);border-color:var(--bad)}
+.daybar i.cur{background:#fff;border-color:var(--g8);box-shadow:0 0 0 4px rgba(11,70,61,.15);animation:pulse 1.4s infinite}
+.meter{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;color:var(--g8);margin-bottom:12px}
+.meter .mt{flex:1;height:10px;border-radius:9px;background:var(--mint2);overflow:hidden}
+.meter .mt i{display:block;height:100%;border-radius:9px;transition:width .8s cubic-bezier(.2,.8,.2,1),background .5s}
+.meter em{font-style:normal;min-width:44px;text-align:left}
+.scene{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(0,0,0,.5);animation:rise .45s both}
+.scene .art{position:relative;height:132px;display:flex;align-items:flex-end;justify-content:space-between;padding:14px 18px;color:#fff;overflow:hidden}
+.scene .art::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.55) 1.2px,transparent 1.7px);background-size:12px 12px;opacity:.35;-webkit-mask-image:radial-gradient(60% 100% at 0% 0%,#000,transparent 70%);mask-image:radial-gradient(60% 100% at 0% 0%,#000,transparent 70%)}
+.scene .art .big{position:absolute;left:18px;top:12px;opacity:.95}
+.scene .art .big svg.i{width:62px;height:62px;stroke-width:1.5}
+.scene .art time{font-family:'Reem Kufi';font-size:34px;font-weight:700;line-height:1;position:relative}
+.scene .art .place{position:relative;font-size:13px;font-weight:800;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.3);padding:4px 11px;border-radius:99px}
+.scene .stx{padding:16px 18px 4px;font-size:16px;line-height:1.85}
+.thought{margin:8px 18px 18px;background:var(--sand);border-radius:18px 18px 18px 4px;padding:10px 14px;font-size:15px;color:#6B4A12;position:relative}
+.thought b{display:block;font-size:12px;color:var(--gold)}
+.fb.mid{background:#FBF2DF;border:1px solid #EBD5A6}
+.fb.mid h4{color:#8A5F14}
+.ending{background:var(--g8);color:#E3EFEA;border-radius:18px;padding:14px 16px;margin-bottom:10px;font-size:15px;line-height:1.8}
+.lesson .ending b,.ending b{color:var(--gold2);display:block;font-size:13px}
+.recap{display:grid;gap:6px}
+.recap>div{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:8px 10px;font-size:14px;line-height:1.6}
+.recap>div>i{flex:none;font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:900}
+.recap small{color:var(--muted);display:block;font-size:12px}
+
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes pop{0%{opacity:0;transform:scale(.94)}100%{opacity:1;transform:none}}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
@@ -374,10 +412,10 @@ footer b{color:var(--g6)}
       <button class="qrbtn" id="qrOpen" aria-label="رمز الدخول للمشاركين"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 14v.01M14 21h.01M17 21h4v-4"/></svg>رمز الدخول</button>
     </div>
     <h1>مختبر <span class="g">الأمن السيبراني</span></h1>
-    <p class="lead">ثماني تجارب تفاعلية تضعك مكان الضحية… لتعرف كيف يفكر المهاجم، وتكشف حيلته قبل أن تنقر.</p>
+    <p class="lead">تسع تجارب تفاعلية تضعك مكان الضحية… لتعرف كيف يفكر المهاجم، وتكشف حيلته قبل أن تنقر.</p>
     <div class="hstats">
-      <span><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>٨ تجارب</span>
-      <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>نحو ٤٠ دقيقة</span>
+      <span><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>٩ تجارب</span>
+      <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>نحو ٥٠ دقيقة</span>
       <span><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>من جوالك</span>
     </div>
   </div>
@@ -2091,7 +2129,16 @@ const I = {
   bell:'<path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/>',
   file:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/>',
   clip:'<path d="M21 11 12 20a6 6 0 0 1-8.5-8.5l9-9a4 4 0 0 1 5.7 5.7l-9 9a2 2 0 0 1-2.8-2.8l8.5-8.5"/>',
-  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  coffee:'<path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v2M12 3v2"/>',
+  usb:'<rect x="8" y="9" width="8" height="12" rx="1"/><path d="M10 9V4h4v5"/>',
+  door:'<path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17"/><path d="M3 21h18M15 12h.01"/>',
+  key:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/>',
+  monitor:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+  qr:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 14v.01M14 21h.01M17 21h4v-4"/>',
+  home:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>',
+  camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
 };
 const ic = (n, cls='') => `<svg class="i ${cls}" viewBox="0 0 24 24">${I[n]}</svg>`;
 function toast(t){ const e=$('#toast'); e.textContent=t; e.classList.add('on'); clearTimeout(e._t); e._t=setTimeout(()=>e.classList.remove('on'),2200); }
@@ -2515,13 +2562,118 @@ run(B, api){
   }
 }});
 
+
+/* ---------- 9. Story: a day in Sara's life ---------- */
+LABS.push({ id:'story', wide:1, isNew:1, title:'يوم في حياة سارة', desc:'قصة يوم عمل عادي لمنسّقة متطوعين في جمعية «أثر»: ثمانية مواقف من الحياة اليومية، من قهوة الصباح إلى منشور المساء — وكل قرار يغيّر نهاية اليوم.', axis:'سيناريو قصصي', min:10, icon:'sun', tone:'t-gold', max:16,
+run(B, api){
+  const TOD=['linear-gradient(135deg,#E9B866,#C98A3A)','linear-gradient(135deg,#D9A24E,#B8842A)','linear-gradient(135deg,#5FA394,#2F7A6C)','linear-gradient(135deg,#3E8A7C,#106158)','linear-gradient(135deg,#1F7466,#0B463D)','linear-gradient(135deg,#167366,#0B463D)','linear-gradient(135deg,#8E5A2E,#6B3A22)','linear-gradient(135deg,#123B36,#06201C)'];
+  const SC=[
+    {time:'7:45 ص',place:'مقهى قرب المقر',icon:'coffee',
+     text:'تبدأ سارة يومها بقهوة الصباح. يتصل المدير: «نحتاج كشف المتطوعين لحملة الشتاء خلال ربع ساعة». تفتح لابتوب العمل فتجد شبكة اسمها <span class="ltr mono" style="font-size:14px">Free_Cafe_WiFi</span> بلا كلمة مرور.',
+     think:'ربع ساعة بس… والشبكة مفتوحة قدامي.', tip:'الشبكات العامة لا تصلح للبيانات الحساسة — استخدم اتصالك الخاص',
+     ch:[['تتصل بالشبكة المجانية وترسل الملف',0,'الشبكة المفتوحة يمكن لأي شخص في المقهى مراقبتها، وقد يكون المهاجم نفسه من أنشأها باسم مقنع. الملف فيه أسماء وأرقام جوالات 140 متطوعًا.'],
+         ['تشغّل نقطة اتصال من جوالها وترسل عبرها',2,'اتصال خاص ومحمي بكلمة مرور — الخيار الأسلم خارج المقر.'],
+         ['تطلب من الكاشير كلمة مرور شبكة المقهى ثم ترسل',1,'أفضل من شبكة مفتوحة، لكنها تبقى شبكة عامة يشاركك فيها الغرباء. للبيانات الحساسة استخدم اتصالك الخاص.']]},
+    {time:'8:30 ص',place:'موقف سيارات المقر',icon:'usb',
+     text:'وهي تنزل من السيارة، تلمح سارة فلاش ميموري على الأرض مكتوبًا عليه بخط اليد: <b>«رواتب 2026 — سري»</b>.',
+     think:'أكيد طاح من أحد الزملاء… لو أفتحه أعرف صاحبه.', tip:'لا توصل وحدة USB مجهولة أبدًا — سلّمها للمسؤول التقني',
+     ch:[['توصله بجهاز العمل لتعرف صاحبه',0,'هذا أسلوب «الطُّعم»: يترك المهاجم وحدة USB بعنوان مغرٍ، وبمجرد توصيلها قد تعمل برمجية خبيثة وتفتح بابًا إلى شبكة الجمعية.'],
+         ['تسلّمه للمسؤول التقني دون أن تفتحه',2,'تصرف مثالي. يُفحص على جهاز معزول — والعنوان المغري بحد ذاته علامة خطر.'],
+         ['تأخذه للبيت وتفتحه على جهازها الشخصي بدل جهاز العمل',0,'نُقل الخطر إلى جهاز آخر، غالبًا عليه بريد العمل وكلمات مرور محفوظة. الفضول هو ما يراهن عليه المهاجم.']]},
+    {time:'9:10 ص',place:'باب المقر',icon:'door',
+     text:'عند الباب الذي يُفتح بالبطاقة، يقترب رجل بزيّ صيانة يحمل صناديق: <b>«الله يعافيك أمسكي الباب، جاي أصلّح الطابعات ويداي مشغولة»</b>.',
+     think:'شكله صادق، ومن الذوق أساعده.', tip:'تحقّق من هوية أي زائر وموعده قبل دخوله',
+     ch:[['تمسك له الباب، فهو يبدو من الصيانة فعلًا',0,'«التتبّع» من أشهر أساليب الهندسة الاجتماعية الجسدية؛ الزيّ والصناديق تمثيل. في الداخل أجهزة مفتوحة وملفات على المكاتب.'],
+         ['تعتذر بلطف وتطلب منه الانتظار في الاستقبال حتى تتأكد الإدارة من موعده',2,'تصرف مهذب وآمن… واتضح أن الإدارة لم تطلب أي صيانة اليوم!'],
+         ['تُدخله وتبقى معه حتى ينهي عمله',1,'المرافقة تقلل الخطر، لكن الأصل أن يُتحقق من الهوية والموعد قبل الدخول، لا بعده.']]},
+    {time:'10:20 ص',place:'مكتبها',icon:'key',
+     text:'رسالة واتساب من نورة، زميلتها في المالية، على رقمها المحفوظ: <b>«سارة الله يخليك، نسيت كلمة مرور منصة التبرعات وعندي تقرير لازم يطلع الحين، أرسليها لي هنا 🙏»</b>.',
+     think:'هذي نورة نفسها، ورقمها محفوظ عندي… وش المشكلة؟', tip:'كلمات المرور لا تُرسل في المحادثات — ولكل موظف حسابه',
+     ch:[['ترسل كلمة المرور، فالرقم معروف',0,'حساب واتساب نورة كان مخترقًا منذ الصباح. الرقم المعروف لا يعني أن صاحبه هو من يكتب. والمشكلة الأكبر: كلمة مرور واحدة مشتركة بين عدة أشخاص.'],
+         ['تتصل بنورة صوتيًا، وتقترح أن تعيد تعيين كلمة مرورها عبر المسؤول التقني',2,'نورة لم ترسل شيئًا — حسابها مخترق! نبّهت سارة الفريق فورًا. ويجب أن يكون لكل موظف حسابه وكلمة مروره.'],
+         ['ترسلها ثم تحذف الرسالة مباشرة',0,'الحذف لا يُرجع ما قُرئ. كلمات المرور لا تُرسل عبر المحادثات أبدًا، حتى لزميل.']]},
+    {time:'12:40 م',place:'المكتب المشترك',icon:'monitor',
+     text:'يؤذّن الظهر. تقوم سارة للصلاة ثم الغداء، وعلى شاشتها <b>قاعدة بيانات المتبرعين</b> مفتوحة. المكتب مشترك ويمر فيه الزوار والمتطوعون.',
+     think:'دقايق وأرجع، ومحد بيلمس جهازي.', tip:'اقفل الشاشة كلما ابتعدت عن جهازك',
+     ch:[['تقفل الشاشة بضغطة (Win + L) قبل أن تقوم',2,'ثانية واحدة تحمي آلاف السجلات. اجعلها عادة: كلما قمت، اقفل.'],
+         ['تصغّر النافذة فقط',0,'أي عابر يفتحها بنقرة، أو يصوّر الشاشة بجواله. التصغير ليس حماية.'],
+         ['تتركه كما هو، فالقفل التلقائي يعمل بعد 30 دقيقة',1,'القفل التلقائي خط دفاع أخير جيد، لكن 30 دقيقة وقت طويل جدًا في مكتب مشترك.']]},
+    {time:'2:15 م',place:'ممر المقر',icon:'qr',
+     text:'على لوحة الإعلانات ملصق جديد: <b>«تحديث بيانات التأمين الطبي — امسح الرمز قبل نهاية الأسبوع»</b> وتحته رمز QR، دون توقيع أو شعار الموارد البشرية.',
+     think:'التأمين مهم… وهو مجرد رمز أمسحه.', tip:'تحقّق من مصدر أي رمز QR قبل مسحه أو إدخال بيانات',
+     ch:[['تمسح الرمز وتعبّئ بياناتها ورقم هويتها',0,'«تصيّد الرموز»: الرمز يقود لصفحة مزيفة تجمع البيانات. يكفي المهاجم أن يلصق ورقة في مكان عام.'],
+         ['تسأل الموارد البشرية مباشرة قبل أي شيء',2,'الموارد البشرية لم تضع أي ملصق! أُزيل وأُبلغ الجميع.'],
+         ['تمسح الرمز لترى الرابط فقط دون أن تُدخل شيئًا',1,'أقل ضررًا، وقراءة الرابط عادة جيدة. لكن بعض الصفحات الخبيثة تضر بمجرد فتحها، والأسلم التحقق من المصدر أولًا.']]},
+    {time:'4:30 م',place:'نهاية الدوام',icon:'file',
+     text:'بقي عمل، وتريد سارة إكمال ملف <b>«الحالات الاجتماعية للمستفيدين»</b> من البيت الليلة.',
+     think:'أسهل شيء أرسله لإيميلي الشخصي…', tip:'البيانات الحساسة تبقى في المنصة المعتمدة للجمعية',
+     ch:[['ترسله إلى بريدها الشخصي',0,'بيانات «سري للغاية» خرجت من سيطرة الجمعية. البريد الشخصي قد يُخترق، أو يُفتح على أجهزة العائلة.'],
+         ['تفتحه من المساحة السحابية المعتمدة بحسابها وبالتحقق الثنائي',2,'البيانات تبقى في مكانها الآمن، بالصلاحيات نفسها، وكل دخول مسجّل.'],
+         ['تنسخه على فلاش ميموري تحمله معها',0,'الفلاش يضيع بسهولة وغالبًا غير مشفّر — وضياعه يعني تسرّب بيانات صحية واجتماعية حساسة.']]},
+    {time:'9:00 م',place:'البيت',icon:'camera',
+     text:'تنشر سارة على حساب الجمعية صورة جميلة للفريق من اجتماع اليوم. وخلف الفريق سبورة بيضاء عليها كتابات…',
+     think:'الصورة حلوة، والمتابعين بيحبونها.', tip:'راجع خلفية الصور والشاشات قبل النشر',
+     ch:[['تنشرها فورًا',0,'على السبورة كلمة مرور الواي فاي واسم المستخدم لمنصة التبرعات! المهاجمون يكبّرون الصور بحثًا عن هذه التفاصيل.'],
+         ['تكبّر الصورة وتراجع الخلفية قبل النشر، ثم تقصّها',2,'وجدت كلمة مرور الواي فاي على السبورة فقصّتها. ثوانٍ من المراجعة منعت تسريبًا علنيًا.'],
+         ['تنشرها في «القصص» لأنها تختفي بعد 24 ساعة',0,'24 ساعة تكفي لآلاف المشاهدات، ولقطة شاشة واحدة تكفي. ما يُنشر يبقى.']]}
+  ];
+  const res=[]; let i=0, sc=0, safety=100;
+  function meterColor(v){ return v>=75?'var(--ok)':v>=45?'var(--gold)':'var(--bad)'; }
+  function head(){
+    const db=el(`<div class="daybar">${SC.map((_,k)=>(k?'<s></s>':'')+`<i class="${k<res.length?['bad','mid','ok'][res[k]]:k===i?'cur':''}"></i>`).join('')}</div>`);
+    const m=el(`<div class="meter">${ic('shield')}<span>أمان الجمعية</span><div class="mt"><i style="width:${safety}%;background:${meterColor(safety)}"></i></div><em>${ar(safety)}٪</em></div>`);
+    return [db,m];
+  }
+  function intro(){
+    api.pts(0,0); B.innerHTML='';
+    B.append(el(`<div class="brief"><small>${ic('sun')}السيناريو</small><p>عِش يومًا كاملًا مع سارة. في كل موقف: فكّر كما تفكر هي، ثم اختر ما ستفعله. لا توجد أسئلة مباشرة هنا — فقط الحياة اليومية كما هي.</p></div>`));
+    B.append(el(`<div class="char"><div class="av">س</div><div><b>سارة، 29 سنة</b><span>منسّقة المتطوعين في جمعية «أثر» الخيرية منذ سنتين. نشيطة، متعاونة، وتحب أن تنجز بسرعة… وهذا بالضبط ما يعرفه المهاجمون.</span></div></div>`));
+    const b=el(`<button class="btn gold block">ابدأ اليوم ${ic('arrow')}</button>`); b.querySelector('svg').style.transform='scaleX(-1)';
+    b.onclick=show; B.append(b);
+  }
+  function show(){
+    const s=SC[i]; api.pts(sc,i); B.innerHTML='';
+    head().forEach(x=>B.append(x));
+    const card=el(`<div class="scene"><div class="art" style="background:${TOD[i]}"><span class="big">${ic(s.icon)}</span><span class="place">${ar(i+1)} / ${ar(SC.length)} · ${s.place}</span><time>${ar(s.time)}</time></div>
+      <div class="stx">${s.text}</div><div class="thought"><b>سارة تفكّر…</b>«${s.think}»</div></div>`);
+    B.append(card);
+    B.append(el(`<p class="ctx mt" style="font-weight:800;color:var(--g8)">ماذا تفعل سارة؟</p>`));
+    const opts=shuffle(s.ch);
+    const box=el(`<div class="choices">${opts.map((o,k)=>`<button class="choice" data-k="${k}" style="animation-delay:${k*.06}s">${o[0]}</button>`).join('')}</div>`);
+    B.append(box);
+    box.querySelectorAll('.choice').forEach(c=>c.onclick=()=>{
+      const o=opts[+c.dataset.k], p=o[1];
+      res.push(p); sc+=p; safety=Math.max(0,safety-(p===2?0:p===1?5:13));
+      box.querySelectorAll('.choice').forEach((x,k)=>{ x.disabled=true; if(opts[k][1]===2) x.classList.add('right'); });
+      if(p<2) c.classList.add('wrong');
+      api.pts(sc,i+1);
+      const m=B.querySelector('.meter'); m.querySelector('.mt i').style.width=safety+'%'; m.querySelector('.mt i').style.background=meterColor(safety); m.querySelector('em').textContent=ar(safety)+'٪';
+      const d=B.querySelector('.daybar').querySelectorAll('i')[i]; d.className=['bad','mid','ok'][p];
+      const t=[['bad',ic('x')+'ماذا حدث بعدها؟'],['mid',ic('alert')+'نصف الطريق'],['ok',ic('check')+'قرار موفّق']][p];
+      B.append(el(`<div class="fb ${t[0]}"><h4>${t[1]}</h4><div>${o[2]}</div></div>`));
+      const nx=el(`<button class="btn block mt">${i<SC.length-1?'يكمل اليوم…':'نهاية اليوم'}</button>`);
+      nx.onclick=()=>{ i++; i<SC.length?show():end(); };
+      B.append(nx); api.scrollEnd();
+    });
+  }
+  function end(){
+    const story = sc>=14 ? 'تنام سارة مطمئنة، ولا تعلم أن قراراتها الصغيرة أوقفت عدة محاولات اختراق في يوم واحد. هكذا يبدو «خط الدفاع الأول».'
+      : sc>=8 ? 'مرّ اليوم بسلام نسبي… لكن بعض الأبواب بقيت مواربة. في الصباح يطلب المسؤول التقني من سارة مراجعة ما حدث أمس.'
+      : 'صباح اليوم التالي: رسائل غريبة تصل للمتبرعين من بريد الجمعية، والملفات المشتركة لا تُفتح. وكل خيوط الحادثة تعود إلى قرارات الأمس الصغيرة.';
+    const col=['var(--bad)','var(--gold)','var(--ok)'], sym=['✗','~','✓'];
+    api.finish(sc, `<div class="ending"><b>نهاية اليوم — أمان الجمعية ${ar(safety)}٪</b>${story}</div>
+      <div class="recap">${SC.map((s,k)=>`<div><i style="background:${col[res[k]]}">${sym[res[k]]}</i><div><small>${ar(s.time)} · ${s.place}</small>${s.tip}</div></div>`).join('')}</div>`);
+  }
+  intro();
+}});
+
 /* ================= home ================= */
 const TOTAL=LABS.reduce((a,l)=>a+l.max,0);
 function renderHome(){
   const g=$('#grid'); g.innerHTML='';
   LABS.forEach((l,k)=>{
     const r=S.res[l.id];
-    const c=el(`<button class="lab ${l.tone} ${r?'done':''}" style="animation-delay:${k*.06}s">
+    const c=el(`<button class="lab ${l.tone} ${l.wide?'wide':''} ${r?'done':''}" style="animation-delay:${k*.06}s">${l.isNew&&!r?'<span class="new">جديد</span>':''}
       <span class="num">${ar(String(k+1).padStart(2,'0'))}</span>
       <span class="ic">${ic(l.icon)}</span>
       <h3>${l.title}</h3><p>${l.desc}</p>
